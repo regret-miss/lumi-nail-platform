@@ -120,6 +120,7 @@
 ├─ ruoyi-admin-web/                  # 管理后台（Vben monorepo）
 ├─ ruoyi-consumer-uniapp/            # 消费者小程序 / H5
 ├─ ruoyi-viewer-web/                 # 3D/AR 试戴 H5
+├─ nail-art-mp/                      # 微信小程序（微信开发者工具工程，appid wx443c807f776974ca）
 └─ packages/nail-viewer/             # 甲型参数化几何（14 种）
 ```
 
