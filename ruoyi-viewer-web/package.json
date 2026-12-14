@@ -11,6 +11,7 @@
     ]
   },
   "scripts": {
+    "preinstall": "pnpm -C ../packages/nail-viewer install",
     "weights": "node scripts/copy-handpose-weights.mjs && node scripts/copy-unet-model.mjs",
     "dev": "pnpm run weights && vite",
     "build": "pnpm run weights && vue-tsc --noEmit && vite build",
